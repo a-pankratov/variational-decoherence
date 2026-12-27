@@ -27,7 +27,7 @@ authors:
     affiliation: "Independent researcher, Moscow, Russia"
 version: 1.0
 date-released: "2026-12-27"
-№ doi: 10.5281/zenodo.XXXXXXX
+# doi: 10.5281/zenodo.XXXXXXX
 license: CC-BY-4.0
 url: "https://github.com/a-pankratov/variational-decoherence"
 repository-code: "https://github.com/a-pankratov/variational-decoherence"
