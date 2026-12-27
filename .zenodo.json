@@ -1,0 +1,72 @@
+{
+  "title": "Variational Decoherence Without Circularity: Reforming the Kolmogorov Action Functional in Carrier-Free Onto-Information",
+  "description": "In recent formulations of carrier-free onto-information (OI), the quantum-to-classical transition is derived from a variational principle δS_K = 0 combining Kolmogorov complexity K(s) with the relative entropy of coherence H_rel(ρ_S ‖ ρ_diag). This paper shows that the original functional cannot derive either the Born rule or single-outcome collapse without circularity: H_rel, the trace operation, and reduced density operators already encode quadratic probability weights |c_i|². Replacing the uncomputable complexity term with a regularized two-part minimum description length (MDL) cost L_M(Π(ρ)) and adding an explicit environment-stability penalty D_SE(Π) yields a computable variational criterion for pointer-basis selection in which the Born rule enters transparently as an input axiom. For a dephasing qubit, the MDL term leaves the structure of the stationarity equation invariant while shifting the dimensionless coupling ratio from λ = β/γ to λ_eff = (α + β)/γ. Solving the resulting optimization problem analytically reveals two distinct large-λ_eff scaling laws for the angular offset δ = θ* − φ(t) from the instantaneous eigenbasis: O(λ_eff⁻¹) for mixed states (0 < r < 1) and O((λ_eff ln λ_eff)⁻¹) for pure states (r = 1), separated by a boundary layer of width 1 − r ∼ (λ_eff ln λ_eff)⁻². A separate section refines the sheaf-theoretic formulation of contextuality: pairwise consistency (compatible family) is distinguished from global extendability (nontrivial Čech class), with an explicit correction to §3.5 of 2026d. Finally, the reformed criterion is compared with quantum Darwinism and with the sheaf macrosociology of 2026c: the condition Čech H¹ = 0 expresses global gluing in both cases, but in 2026e for the pointer basis and in 2026c for institutional HL-EOCs. Embedding the result into the OI framework requires an explicit caveat: S̃ is a noetic reconstruction, not an onto-functional; at the onto-level it corresponds to structural extremality with respect to the measure μ, whose formulation is the Proto-Physical Complex (PFC).",
+  "creators": [
+    {
+      "name": "Pankratov, Anatoly",
+      "affiliation": "Independent researcher, Moscow, Russia",
+      "orcid": "0009-0001-2072-1599"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Pankratov, Anatoly",
+      "type": "ContactPerson",
+      "affiliation": "Independent researcher, Moscow, Russia",
+      "orcid": "0009-0001-2072-1599"
+    }
+  ],
+  "keywords": [
+    "variational decoherence",
+    "Born rule",
+    "minimum description length",
+    "pointer basis",
+    "quantum Darwinism",
+    "sheaf contextuality",
+    "carrier-free onto-information",
+    "Proto-Physical Complex",
+    "HL-EOC",
+    "sheaf macrosociology"
+  ],
+  "license": "cc-by-4.0",
+  "version": "1.0",
+  "language": "eng",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24793964",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24852725",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24849504",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24891738",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "references": [
+    "Pankratov, A. (2026a). Beyond Substance: A Theory of Carrier-Free Onto-Information and Synchronous Onto-Initiation. Zenodo. https://doi.org/10.5281/zenodo.24793964",
+    "Pankratov, A. (2026c). Sheaf Macrosociology: High-Level Emergent Onto-Complexes, Institutional Gluing, and Čech Cohomology in Carrier-Free Onto-Information. Zenodo. https://doi.org/10.5281/zenodo.24849504",
+    "Pankratov, A. (2026d). The Interpretation Crisis in Quantum Mechanics as an Empirical Manifestation of Carrier-Free Onto-Information. Zenodo. https://doi.org/10.5281/zenodo.24852725",
+    "Pankratov, A. (2026). The Architecture of Pure Relations: A Living Survey of the Carrier-Free Onto-Information Research Programme. Zenodo. https://doi.org/10.5281/zenodo.24891738"
+  ],
+  "notes": "2026e. Primary preprint for Spoke 7 (reform of S_K) of the carrier-free onto-information research programme. Concept DOI of the Living Survey: 10.5281/zenodo.24891738. See CHANGELOG.md in the GitHub repository for the version history.",
+  "communities": [],
+  "grants": [],
+  "subjects": []
+}
