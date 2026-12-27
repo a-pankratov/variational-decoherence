@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this paper, please cite it as below."
 type: article
-title: "Variational Decoherence Without Circularity":" Reforming the Kolmogorov Action Functional in Carrier-Free Onto-Information"
+title: "Variational Decoherence Without Circularity: Reforming the Kolmogorov Action Functional in Carrier-Free Onto-Information"
 abstract: >-
   In recent formulations of carrier-free onto-information (OI), the
   quantum-to-classical transition is derived from a variational principle
@@ -20,7 +20,7 @@ abstract: >-
   O((λ_eff ln λ_eff)⁻¹) for pure states, separated by a boundary layer of
   width 1 − r ∼ (λ_eff ln λ_eff)⁻².
 authors:
-  - family-names: Pankratov
+    family-names: Pankratov
     given-names: Anatoly
     orcid: "https://orcid.org/0009-0001-2072-1599"
     email: "xapankratov@gmail.com"
