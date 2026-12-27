@@ -2,23 +2,6 @@ cff-version: 1.2.0
 message: "If you use this paper, please cite it as below."
 type: article
 title: "Variational Decoherence Without Circularity: Reforming the Kolmogorov Action Functional in Carrier-Free Onto-Information"
-abstract: >-
-  In recent formulations of carrier-free onto-information (OI), the
-  quantum-to-classical transition is derived from a variational principle
-  δS_K = 0 combining Kolmogorov complexity K(s) with the relative entropy
-  of coherence H_rel(ρ_S ‖ ρ_diag). This paper shows that the original
-  functional cannot derive either the Born rule or single-outcome collapse
-  without circularity: H_rel, the trace operation, and reduced density
-  operators already encode quadratic probability weights |c_i|². Replacing
-  the uncomputable complexity term with a regularized two-part MDL cost
-  L_M(Π(ρ)) and adding an explicit environment-stability penalty D_SE(Π)
-  yields a computable variational criterion for pointer-basis selection in
-  which the Born rule enters transparently as an input axiom. For a
-  dephasing qubit, the MDL term shifts the dimensionless coupling ratio
-  from λ = β/γ to λ_eff = (α + β)/γ, and two non-commuting large-λ_eff
-  scaling laws are established: O(λ_eff⁻¹) for mixed states and
-  O((λ_eff ln λ_eff)⁻¹) for pure states, separated by a boundary layer of
-  width 1 − r ∼ (λ_eff ln λ_eff)⁻².
 authors:
   - family-names: Pankratov
     given-names: Anatoly
@@ -26,11 +9,10 @@ authors:
     email: "xapankratov@gmail.com"
     affiliation: "Independent researcher, Moscow, Russia"
 version: 1.0
-date-released: "2026-12-27"
-doi: 10.5281/zenodo.24793964
+date-released: 2026-12-27
 license: CC-BY-4.0
-url: "https://github.com/a-pankratov/variational-decoherence"
-repository-code: "https://github.com/a-pankratov/variational-decoherence"
+url: "https://github.com/xapankratov/variational-decoherence"
+repository-code: "https://github.com/xapankratov/variational-decoherence"
 keywords:
   - variational decoherence
   - Born rule
@@ -42,40 +24,3 @@ keywords:
   - Proto-Physical Complex
   - HL-EOC
   - sheaf macrosociology
-references:
-  - type: article
-    title: "Beyond Substance: A Theory of Carrier-Free Onto-Information and Synchronous Onto-Initiation"
-    authors:
-      - family-names: Pankratov
-        given-names: Anatoly
-        orcid: "https://orcid.org/0009-0001-2072-1599"
-    year: 2026
-    doi: 10.5281/zenodo.24793964
-    notes: "Foundational Core (Hub 1.0)"
-  - type: article
-    title: "The Interpretation Crisis in Quantum Mechanics as an Empirical Manifestation of Carrier-Free Onto-Information"
-    authors:
-      - family-names: Pankratov
-        given-names: Anatoly
-        orcid: "https://orcid.org/0009-0001-2072-1599"
-    year: 2026
-    doi: 10.5281/zenodo.24852725
-    notes: "Spoke 1 — quantum foundations (2026d); §3.5 corrected in 2026e"
-  - type: article
-    title: "Sheaf Macrosociology: High-Level Emergent Onto-Complexes, Institutional Gluing, and Čech Cohomology in Carrier-Free Onto-Information"
-    authors:
-      - family-names: Pankratov
-        given-names: Anatoly
-        orcid: "https://orcid.org/0009-0001-2072-1599"
-    year: 2026
-    doi: 10.5281/zenodo.24849504
-    notes: "Spoke 4 — macrosociology (2026c); compared in §7 of 2026e"
-  - type: article
-    title: "The Architecture of Pure Relations: A Living Survey of the Carrier-Free Onto-Information Research Programme"
-    authors:
-      - family-names: Pankratov
-        given-names: Anatoly
-        orcid: "https://orcid.org/0009-0001-2072-1599"
-    year: 2026
-    doi: 10.5281/zenodo.24891738
-    notes: "Living Survey (Concept DOI); 2026e is Spoke 7"
