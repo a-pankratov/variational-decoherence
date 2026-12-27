@@ -9,7 +9,7 @@ authors:
     email: "xapankratov@gmail.com"
     affiliation: "Independent researcher, Moscow, Russia"
 version: 1.0
-date-released: 2026-12-27
+date-released: "2026-12-27"
 license: CC-BY-4.0
 url: "https://github.com/xapankratov/variational-decoherence"
 repository-code: "https://github.com/xapankratov/variational-decoherence"
